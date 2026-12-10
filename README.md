@@ -10,7 +10,7 @@
 
 ###
 
-<p data-importer="text" align="left">✨ Creating bugs since 2024<br>📚 I'm currently learning AWS, SQL, and a lot more<br>🎯 Goals: to be a Data Engineer<br>🎲 Fun fact: I'm originally an automotive engineer</p>
+<p data-importer="text" align="left">✨ Creating bugs since 2024<br>📚 I'm currently learning AWS, SQL, and a lot more<br>🎯 Goals: to be a Data Engineer<br>🎲 Fun fact: I'm originally an Automotive Engineer</p>
 
 ###
 
