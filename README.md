@@ -1,16 +1,26 @@
-## Hi there 👋
+<h1 data-importer="text" align="left">Hey 👋 What's up?</h1>
 
-<!--
-**andrasv96/andrasv96** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+###
 
-Here are some ideas to get you started:
+<p data-importer="text" align="left">My name is András and I'm on my way to be a Data Engineer</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+###
+
+<h2 data-importer="text" align="left">About me</h2>
+
+###
+
+<p data-importer="text" align="left">✨ Creating bugs since 2024<br>📚 I'm currently learning AWS, SQL, and a lot more<br>🎯 Goals: to be a Data Engineer<br>🎲 Fun fact: I'm originally an automotive engineer</p>
+
+###
+
+<h2 data-importer="text" align="left">I code with</h2>
+
+###
+
+<div data-importer="techs" align="left">
+  <img src="https://github.com/devicons/devicon/blob/v2.18.0/icons/python/python-original.svg" height="40" alt="javascript logo"  />
+  <img width="12" />
+</div>
+
+###
