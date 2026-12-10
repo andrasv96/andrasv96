@@ -19,7 +19,11 @@
 ###
 
 <div data-importer="techs" align="left">
-  <img src="https://github.com/devicons/devicon/blob/v2.18.0/icons/python/python-original.svg" height="40" alt="javascript logo"  />
+  <img src="https://github.com/devicons/devicon/blob/v2.18.0/icons/python/python-original.svg" height="40" alt="python logo"  />
+  <img width="12" />
+  <img src="https://github.com/devicons/devicon/blob/v2.18.0/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
+  <img width="12" />
+  <img src="https://github.com/devicons/devicon/blob/v2.18.0/icons/vscode/vscode-original.svg" height="40" alt="vscode logo"  />
   <img width="12" />
 </div>
 
